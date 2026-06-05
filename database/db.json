@@ -1,0 +1,79 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Manager",
+      "email": "manager@test.com",
+      "password": "asdasd",
+      "role": "manager"
+    },
+    {
+      "id": 2,
+      "name": "Collaborator",
+      "email": "user@test.com",
+      "password": "sasa",
+      "role": "collaborator"
+    },
+    {
+      "name": "Anni",
+      "email": "a@a.com",
+      "password": "123456",
+      "role": "collaborator",
+      "id": 3
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Website Redesign",
+      "description": "Corporate website redesign",
+      "status": "In Progress",
+      "createdAt": "2025-01-15",
+      "assignedTo": 1
+    },
+    {
+      "id": 2,
+      "name": "Mobile App",
+      "description": "New mobile application",
+      "status": "Done",
+      "createdAt": "2025-02-10",
+      "assignedTo": 2
+    },
+    {
+      "name": "Test",
+      "description": "Test test",
+      "status": "In Progress",
+      "assignedTo": "3",
+      "createdAt": "2026-06-05",
+      "id": 3
+    },
+    {
+      "name": "Test 2",
+      "description": "Test",
+      "status": "In Progress",
+      "assignedTo": 3,
+      "createdAt": "2026-06-05",
+      "id": 4
+    }
+  ],
+  "activities": [
+    {
+      "user": "Anni",
+      "action": "changed project status to \"In Progress\"",
+      "date": "2026-06-05T07:52:00.841Z",
+      "id": 1
+    },
+    {
+      "user": "Anni",
+      "action": "changed project status to \"Pending\"",
+      "date": "2026-06-05T07:52:06.189Z",
+      "id": 2
+    },
+    {
+      "user": "Anni",
+      "action": "changed project status to \"In Progress\"",
+      "date": "2026-06-05T09:19:32.036Z",
+      "id": 3
+    }
+  ]
+}
